@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lowendrpg",
+  "version": "1.0.0",
+  "name": "Low-End RPG",
+  "description": "A lightweight RPG foundation designed for low-end computers.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.lowendrpg.LowEndRpgMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
